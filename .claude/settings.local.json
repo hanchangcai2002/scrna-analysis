@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//jet/home/hcai5/.ssh/**)",
+      "Bash(mkdir -p DE_analysis DID_model UTR_analysis GEE_comparison Poisson_simulation archive)",
+      "Bash(cp Poisson_05_0108.R    Poisson_simulation/main.R)",
+      "Bash(cp Poisson_05_0108.sh   Poisson_simulation/submit.sh)",
+      "Bash(cp 4_DE_analysis_0714.R DE_analysis/main.R)",
+      "Bash(cp 4_DE_0714.sh         DE_analysis/submit.sh)",
+      "Bash(mkdir -p simulation realworld archive)",
+      "Bash(cp Main_0731.R          simulation/main.R)",
+      "Bash(cp Main_0731.sh         simulation/submit.sh)",
+      "Bash(cp func_0731.R          simulation/functions.R)",
+      "Bash(cp realworld_0920.R     realworld/main.R)",
+      "Bash(git init:*)",
+      "Bash(git config:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ]
+  }
+}
